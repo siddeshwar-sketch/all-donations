@@ -1,0 +1,163 @@
+.seeker-dashboard {
+  padding: 40px 20px;
+}
+
+.dashboard-header {
+  margin-bottom: 40px;
+  text-align: left;
+}
+
+.dashboard-header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.dashboard-header p {
+  color: var(--text-muted);
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+.dashboard-main {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.active-requests {
+  padding: 30px;
+}
+
+.active-requests h3 {
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 15px;
+}
+
+.campaign-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.campaign-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.campaign-item.pending-review {
+  border-left: 4px solid #d73a49;
+}
+
+.campaign-item.active {
+  border-left: 4px solid var(--secondary-color);
+}
+
+.camp-info h4 {
+  margin-bottom: 4px;
+}
+
+.camp-info span {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.camp-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.text-warning {
+  color: #d73a49;
+}
+
+.text-success {
+  color: var(--secondary-color);
+}
+
+.document-upload {
+  padding: 30px;
+}
+
+.document-upload h3 {
+  margin-bottom: 5px;
+}
+
+.document-upload .subtext {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+
+.upload-dropzone {
+  border: 2px dashed var(--border-color);
+  border-radius: 12px;
+  padding: 40px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.02);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.upload-dropzone:hover {
+  border-color: var(--primary-color);
+  background: rgba(88, 166, 255, 0.05);
+}
+
+.upload-icon {
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+.file-types {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 5px;
+  margin-bottom: 15px;
+}
+
+.uploaded-files {
+  border-top: 1px solid var(--border-color);
+  padding-top: 15px;
+}
+
+.file-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  font-size: 0.9rem;
+}
+
+.mt {
+  margin-top: 30px;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.mt-btn {
+  margin-top: 15px;
+}
+
+@media (max-width: 900px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
